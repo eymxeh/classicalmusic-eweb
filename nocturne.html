@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西方古典音乐殿堂 - 肖邦夜曲 Op.9 No.1</title>
+    <style type="text/css">
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Microsoft Yahei", sans-serif;
+    }
+
+    body {
+      background: #f5f3ef;
+      color: #333;
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    .header {
+      width: 100%;
+      background: #5c4b3e;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      padding: 12px 0;
+      border-bottom: 2px solid #c8a878;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .header-box {
+      width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 34px;
+      font-weight: 700;
+      color: #f8f5f0;
+      letter-spacing: 3px;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .logo::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 8px;
+      height: 30px;
+      background: #c8a878;
+      border-radius: 4px;
+    }
+
+    .logo span {
+      color: #c8a878;
+    }
+
+    .nav a {
+      color: #f8f5f0;
+      text-decoration: none;
+      font-size: 17px;
+      padding: 12px 25px;
+      margin: 0 3px;
+      font-weight: 500;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      border: 1px solid transparent;
+    }
+
+    .nav a:hover {
+      color: #5c4b3e;
+      background: #c8a878;
+      border-color: #b89868;
+      transform: translateY(-2px);
+    }
+
+    .container {
+      width: 1220px;
+      margin: 25px auto 40px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 35px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+      border: 1px solid #e0d8ce;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      color: #999;
+      margin-bottom: 20px;
+    }
+
+    .breadcrumb a {
+      color: #c8a878;
+      text-decoration: none;
+    }
+
+    .work-head {
+      display: grid;
+      grid-template-columns: 520px 1fr;
+      gap: 35px;
+      align-items: start;
+      margin-bottom: 35px;
+    }
+
+    .work-img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #eee;
+    }
+
+    .work-name {
+      font-size: 32px;
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .work-author {
+      font-size: 14px;
+      color: #fff;
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 15px;
+      margin-bottom: 16px;
+      background: #c8a878;
+    }
+
+    .work-intro {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.9;
+      margin-bottom: 14px;
+      text-align: justify;
+    }
+
+    .play-box {
+      background: #f9f6f1;
+      border: 1px solid #e0d8ce;
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-top: 8px;
+    }
+
+    .play-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #5c4b3e;
+      margin-bottom: 6px;
+    }
+
+    .play-desc {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 14px;
+    }
+
+    .play-btn {
+      background: #5c4b3e;
+      color: #f8f5f0;
+      border: none;
+      font-size: 15px;
+      padding: 10px 28px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .play-btn:hover {
+      background: #c8a878;
+      color: #5c4b3e;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 600;
+      color: #333;
+      margin: 30px 0 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #f2f2f2;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 80px;
+      height: 2px;
+      background: #c8a878;
+      border-radius: 2px;
+    }
+
+    .movement-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .movement {
+      background: #f9f9f9;
+      border: 1px solid #eee;
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+
+    .movement-name {
+      font-size: 16px;
+      font-weight: 600;
+      color: #5c4b3e;
+      margin-bottom: 6px;
+    }
+
+    .movement-desc {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.7;
+    }
+
+    .composer-box {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 28px;
+      background: #f9f6f1;
+      border: 1px solid #e0d8ce;
+      border-radius: 10px;
+      padding: 24px;
+      align-items: start;
+    }
+
+    .composer-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .composer-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 4px;
+    }
+
+    .composer-years {
+      font-size: 13px;
+      color: #c8a878;
+      margin-bottom: 10px;
+    }
+
+    .composer-intro {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.9;
+      text-align: justify;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 32px;
+      color: #5c4b3e;
+      text-decoration: none;
+      font-size: 15px;
+      border: 1px solid #c8a878;
+      padding: 8px 22px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    .back-link:hover {
+      background: #c8a878;
+      color: #fff;
+    }
+
+    .footer {
+      width: 100%;
+      background: #3a3a38;
+      color: #f8f5f0;
+      padding: 50px 0;
+      margin-top: 10px;
+      border-top: 3px solid #c8a878;
+      box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
+    }
+
+    .footer-box {
+      width: 1220px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .footer-logo {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: #f8f5f0;
+    }
+
+    .footer-logo span {
+      color: #c8a878;
+    }
+
+    .footer-txt {
+      font-size: 14px;
+      color: #999;
+    }
+
+        /* 音乐播放器：播放 / 暂停 / 重新播放 */
+        .player {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .player-btn {
+            background: #5c4b3e;
+            color: #f8f5f0;
+            border: none;
+            font-size: 14px;
+            padding: 9px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        .player-btn:hover {
+            background: #c8a878;
+            color: #5c4b3e;
+        }
+        .player-progress {
+            flex: 1;
+            accent-color: #c8a878;
+            cursor: pointer;
+        }
+        .player-time {
+            font-size: 13px;
+            color: #888;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-box">
+            <div class="logo">Classic<span>Pulse</span></div>
+            <nav class="nav">
+                <a href="index.html">首页</a>
+                <a href="works.html">经典作品</a>
+                <a href="register.html">乐迷注册</a>
+                <a href="animate.html">乐动视觉</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="works.html">经典作品</a> &gt;&gt; 肖邦夜曲 Op.9 No.1
+        </div>
+        <div class="work-head">
+            <img src="image/肖邦夜曲.jpg" alt="肖邦夜曲 Op.9 No.1" class="work-img">
+            <div>
+                <div class="work-name">肖邦夜曲 Op.9 No.1</div>
+                <div class="work-author">肖邦</div>
+                <p class="work-intro">夜曲是肖邦最具代表性的体裁之一，他一生创作了二十一首夜曲。这首降 B 小调夜曲是 Op.9 的第一首，创作于 1830 至 1832 年间，题献给玛丽·普莱耶尔夫人。</p>
+                <p class="work-intro">旋律如夜晚的低语，装饰音细腻而忧伤，左手宽广的琶音托起右手歌唱性的线条。肖邦把钢琴的歌唱性发挥到极致，因此被誉为“钢琴诗人”。</p>
+                <div class="play-box">
+                    <div class="play-title">聆听完整曲目</div>
+                    <div class="play-desc">完整录音 · Florence Robineau 演奏，来源 Wikimedia Commons，点击播放即可聆听。</div>
+                    <div class="player">
+                        <audio src="audio/nocturne.mp3" preload="metadata"></audio>
+                        <button class="player-btn toggle-btn">▶ 播放</button>
+                        <button class="player-btn replay-btn">↺ 重新播放</button>
+                        <input type="range" class="player-progress" value="0" min="0" step="0.1">
+                        <span class="player-time">00:00 / 00:00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">乐章导览</h2>
+        <div class="movement-list">
+            <div class="movement">
+                <div class="movement-name">主题段落</div>
+                <div class="movement-desc">降 B 小调的旋律缓缓展开，如夜色中沉思的独白。</div>
+            </div>
+            <div class="movement">
+                <div class="movement-name">中段</div>
+                <div class="movement-desc">转入明朗的调性，情绪稍稍舒展，仍带着淡淡的忧伤。</div>
+            </div>
+            <div class="movement">
+                <div class="movement-name">再现与尾声</div>
+                <div class="movement-desc">主题带着更丰富的装饰音归来，最终消散在夜色里。</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">作曲家</h2>
+        <div class="composer-box">
+            <img src="image/肖邦夜曲.jpg" alt="弗里德里克·肖邦" class="composer-img">
+            <div>
+                <div class="composer-name">弗里德里克·肖邦</div>
+                <div class="composer-years">1810 – 1849 · 波兰</div>
+                <p class="composer-intro">浪漫主义钢琴音乐的代表人物，一生几乎只为钢琴创作。夜曲、圆舞曲、玛祖卡、波兰舞曲在他笔下都成为诗篇，他把钢琴变成了最会歌唱的乐器。</p>
+            </div>
+        </div>
+
+        <a href="works.html" class="back-link">← 返回经典作品</a>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-box">
+            <div class="footer-logo">Classic<span>Pulse</span></div>
+            <div class="footer-txt">© 2027 西方古典音乐殿堂 | 古典之美 · 旋律永存 | 版权所有</div>
+        </div>
+    </footer>
+
+
+    <script>
+        // 播放器：播放 / 暂停 / 继续播放 / 重新播放
+        function formatTime(seconds) {
+            if (isNaN(seconds)) { return "00:00"; }
+            var m = Math.floor(seconds / 60);
+            var s = Math.floor(seconds % 60);
+            return (m < 10 ? "0" + m : m) + ":" + (s < 10 ? "0" + s : s);
+        }
+
+        document.querySelectorAll(".player").forEach(function (player) {
+            var audio = player.querySelector("audio");
+            var toggleBtn = player.querySelector(".toggle-btn");
+            var replayBtn = player.querySelector(".replay-btn");
+            var progress = player.querySelector(".player-progress");
+            var timeText = player.querySelector(".player-time");
+
+            // 播放 / 暂停 / 继续播放
+            toggleBtn.addEventListener("click", function () {
+                if (audio.paused) {
+                    // 同时只播放一首，先暂停页面上其他曲子
+                    document.querySelectorAll(".player audio").forEach(function (other) {
+                        if (other !== audio) { other.pause(); }
+                    });
+                    audio.play();
+                } else {
+                    audio.pause();
+                }
+            });
+
+            // 重新播放：回到开头重新开始
+            replayBtn.addEventListener("click", function () {
+                audio.currentTime = 0;
+                audio.play();
+            });
+
+            // 按钮文字随状态变化
+            audio.addEventListener("play", function () {
+                toggleBtn.textContent = "⏸ 暂停";
+            });
+            audio.addEventListener("pause", function () {
+                toggleBtn.textContent = audio.currentTime > 0 ? "▶ 继续播放" : "▶ 播放";
+            });
+            audio.addEventListener("ended", function () {
+                toggleBtn.textContent = "▶ 播放";
+            });
+
+            // 进度条与时间显示
+            audio.addEventListener("loadedmetadata", function () {
+                progress.max = audio.duration;
+                timeText.textContent = "00:00 / " + formatTime(audio.duration);
+            });
+            audio.addEventListener("timeupdate", function () {
+                progress.value = audio.currentTime;
+                timeText.textContent =
+                    formatTime(audio.currentTime) + " / " + formatTime(audio.duration);
+            });
+
+            // 拖动进度条跳转
+            progress.addEventListener("input", function () {
+                audio.currentTime = progress.value;
+            });
+        });
+    </script>
+</body>
+</html>

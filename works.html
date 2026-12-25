@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西方古典音乐殿堂 - 经典作品</title>
+    <style type="text/css">
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Microsoft Yahei", sans-serif;
+}
+
+body {
+  background: #f5f3ef;
+  color: #333;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+.header {
+  width: 100%;
+  background: #5c4b3e;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  padding: 12px 0;
+  border-bottom: 2px solid #c8a878;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.header-box {
+  width: 1220px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 700;
+  color: #f8f5f0;
+  letter-spacing: 3px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.logo::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 30px;
+  background: #c8a878;
+	border-radius: 4px;
+}
+
+.logo span {
+  color: #c8a878;
+}
+
+.nav a {
+  color: #f8f5f0;
+  text-decoration: none;
+  font-size: 17px;
+  padding: 12px 25px;
+  margin: 0 3px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.nav a:hover {
+  color: #5c4b3e;
+  background: #c8a878;
+  border-color: #b89868;
+  transform: translateY(-2px);
+}
+
+.nav a:active {
+  transform: translateY(0);
+}
+
+.container {
+  width: 1220px;
+  margin: 25px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 35px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+  border: 1px solid #e0d8ce;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f2f2f2;
+  position: relative;
+  text-align: center;
+}
+
+.title span {
+  color: #c8a878;
+}
+
+.title::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 2px;
+  background: #c8a878;
+  border-radius: 2px;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.work-card {
+  background: #f9f9f9;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.work-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.04);
+}
+
+.card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px 18px;
+}
+
+.card-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.card-author {
+  font-size: 13px;
+  color: #fff;
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  background: #c8a878;
+}
+
+.card-desc {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+}
+
+.footer {
+  width: 100%;
+  background: #3a3a38;
+  color: #f8f5f0;
+  padding: 50px 0;
+  margin-top: 10px;
+  border-top: 3px solid #c8a878;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
+}
+
+.footer-box {
+  width: 1220px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 26px;
+  font-weight:700;
+  margin-bottom:15px;
+  color:#f8f5f0;
+}
+
+.footer-logo span {
+  color: #c8a878;
+}
+
+.footer-txt {
+  font-size: 14px;
+  color: #999;
+}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-box">
+            <div class="logo">Classic<span>Pulse</span></div>
+            <nav class="nav">
+                <a href="index.html">首页</a>
+                <a href="works.html">经典作品</a>
+                <a href="register.html">乐迷注册</a>
+                <a href="animate.html">乐动视觉</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 class="title">不朽经典 · <span>旋律永存</span> | 西方古典音乐代表作</h2>
+        <div class="work-grid">
+            <a href="fate.html" style="text-decoration: none;">
+            <div class="work-card">
+                <img src="image\命运交响曲.jpg" alt="命运交响曲" class="card-img">
+                <div class="card-content">
+                    <div class="card-name">命运交响曲</div>
+                    <div class="card-author">贝多芬</div>
+                    <div class="card-desc">经典四音动机开篇，诠释与命运的坚韧抗争，古典主义巅峰，谱写生命不屈信念。</div>
+                </div>
+            </div>
+            </a>
+            <a href="moonlight.html" style="text-decoration: none;">
+            <div class="work-card">
+                <img src="image\月光奏鸣曲.jpg" alt="月光奏鸣曲" class="card-img">
+                <div class="card-content">
+                    <div class="card-name">月光奏鸣曲</div>
+                    <div class="card-author">贝多芬</div>
+                    <div class="card-desc">旋律凄美婉转，如月光倾泻琉森湖，慢板乐章极致抒情，钢琴经典传世之作。</div>
+                </div>
+            </div>
+            </a>
+            <a href="nocturne.html" style="text-decoration: none;">
+            <div class="work-card">
+                <img src="image\肖邦夜曲.jpg" alt="肖邦夜曲" class="card-img">
+                <div class="card-content">
+                    <div class="card-name">肖邦夜曲Op.9 No.1</div>
+                    <div class="card-author">肖邦</div>
+                    <div class="card-desc">诗意旋律交织，温柔深情，诠释钢琴诗人美誉，浪漫主义音乐典范。</div>
+                </div>
+            </div>
+            </a>
+            <a href="twinkle.html" style="text-decoration: none;">
+            <div class="work-card">
+                <img src="image\小星星变奏曲.jpg" alt="小星星变奏曲" class="card-img">
+                <div class="card-content">
+                    <div class="card-name">小星星变奏曲</div>
+                    <div class="card-author">莫扎特</div>
+                    <div class="card-desc">童谣旋律为基底，12段风格变奏，灵动轻快，尽显超凡创作天赋。</div>
+                </div>
+            </div>
+            </a>
+            <a href="swan-lake.html" style="text-decoration: none;">
+            <div class="work-card">
+                <img src="image\天鹅湖组曲.jpg" alt="天鹅湖组曲" class="card-img">
+                <div class="card-content">
+                    <div class="card-name">天鹅湖组曲</div>
+                    <div class="card-author">柴可夫斯基</div>
+                    <div class="card-desc">旋律优美动人，四小天鹅舞曲家喻户晓，交响芭蕾配乐巅峰之作。</div>
+                </div>
+            </div>
+            </a>
+            <a href="well-tempered.html" style="text-decoration: none;">
+            <div class="work-card">
+                <img src="image\巴赫.jpg" alt="平均律钢琴曲集" class="card-img">
+                <div class="card-content">
+                    <div class="card-name">平均律钢琴曲集</div>
+                    <div class="card-author">巴赫</div>
+                    <div class="card-desc">誉钢琴旧约圣经，48首前奏曲与赋格，复调音乐极致，奠定钢琴音乐基石。</div>
+                </div>
+            </div>
+            </a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-box">
+            <div class="footer-logo">Classic<span>Pulse</span></div>
+            <div class="footer-txt">© 2027 西方古典音乐殿堂 | 古典之美 · 旋律永存 | 版权所有</div>
+        </div>
+    </footer>
+</body>
+</html>

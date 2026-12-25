@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西方古典音乐殿堂 - 乐动视觉</title>
+    <style type="text/css">
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        body{
+            background: #f5f3ef;
+            color: #333;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+        .header {
+            width: 100%;
+            background: #5c4b3e;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            padding: 12px 0;
+            border-bottom: 2px solid #c8a878;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .header-box {
+            width: 1220px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 34px;
+            font-weight: 700;
+            color: #f8f5f0;
+            letter-spacing: 3px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .logo::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 8px;
+            height: 30px;
+            background: #c8a878;
+            border-radius: 4px;
+        }
+        .logo span {
+            color: #c8a878;
+        }
+        .nav a {
+            color: #f8f5f0;
+            text-decoration: none;
+            font-size: 17px;
+            padding: 12px 25px;
+            margin: 0 3px;
+            font-weight: 500;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+        .nav a:hover {
+            color: #5c4b3e;
+            background: #c8a878;
+            border-color: #b89868;
+            transform: translateY(-2px);
+        }
+        .nav a:active {
+            transform: translateY(0);
+        }
+
+        .video-box {
+            width: 1220px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+            border: 1px solid #e0d8ce;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .video-title {
+            font-size: 28px;
+            font-weight:700;
+            color:#333;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+        .video-title span {
+            color:#c8a878;
+        }
+
+        .video-content {
+            width: 100%;
+            height: 600px;
+            line-height: 600px;
+            text-align: center;
+            color:#999;
+            font-size:16px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border:1px dashed #c8a878;
+        }
+
+        .footer {
+            width: 100%;
+            background: #3a3a38;
+            color: #f8f5f0;
+            padding: 50px 0;
+            margin-top: 10px;
+            border-top: 3px solid #c8a878;
+            box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
+        }
+        .footer-box {
+            width:1220px;
+            margin:0 auto;
+            text-align:center;
+        }
+        .footer-logo {
+            font-size:26px;
+            font-weight:700;
+            margin-bottom:15px;
+            color:#f8f5f0;
+        }
+        .footer-logo span {
+            color:#c8a878;
+        }
+        .footer-txt {
+            font-size:14px;
+            color:#999;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-box">
+            <div class="logo">Classic<span>Pulse</span></div>
+            <nav class="nav">
+                <a href="index.html">首页</a>
+                <a href="works.html">经典作品</a>
+                <a href="register.html">乐迷注册</a>
+                <a href="animate.html">乐动视觉</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="video-box">
+        <h2 class="video-title">乐动视觉 · <span>旋律可视化</span></h2>
+        <div class="video-content">
+            <video src="video\当贝多芬的《命运》可视化后，看到了跌宕起伏的一生！ - 1.20181023Line_Riders_-_Beethoven's_5th(Av500289883,P1).mp4" width="100%" height="600" controls="controls" autoplay muted loop>
+                当贝多芬的《命运》可视化后，看到了跌宕起伏的一生！
+            </video>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="footer-box">
+            <div class="footer-logo">Classic<span>Pulse</span></div>
+            <div class="footer-txt">© 2027 西方古典音乐殿堂 | 古典之美 · 旋律永存 | 版权所有</div>
+        </div>
+    </footer>
+</body>
+</html>
